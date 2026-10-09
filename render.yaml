@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: dilo-y-sueltalo
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      # Descomenta para guardar datos anónimos de cada partida (data/partidas.jsonl y logs):
+      # - key: DATOS
+      #   value: "1"

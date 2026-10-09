@@ -1,0 +1,27 @@
+{
+  "name": "dilo-y-sueltalo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Prototipo web del juego de cartas Dilo y suéltalo",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test",
+    "img": "node scripts/optimizar-imagenes.mjs",
+    "dev": "node --watch server/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "qrcode": "^1.5.4",
+    "ws": "^8.22.0"
+  },
+  "devDependencies": {
+    "@fontsource/anton": "^5.3.0",
+    "@fontsource/fredoka": "^5.3.0",
+    "sharp": "^0.35.5"
+  }
+}

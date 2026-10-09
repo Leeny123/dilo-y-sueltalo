@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#222222">
+  <meta name="robots" content="noindex">
+  <title>Dilo y suéltalo</title>
+  <link rel="icon" href="/img/logo.webp" type="image/webp">
+  <link rel="preload" href="/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/fredoka-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-vista="intro">
+  <div id="carga" role="status" aria-live="polite">
+    <img src="/img/logo.webp" alt="Dilo y suéltalo" width="220">
+    <p id="carga-texto">Preparando las cartas…</p>
+    <div class="carga-pista"><div id="carga-barra"></div></div>
+    <small id="carga-sub">Un momentito, ya casi estamos.</small>
+  </div>
+  <div id="banner-conexion" hidden></div>
+  <div id="pantalla"></div>
+  <button id="btn-ayuda" type="button" hidden>?</button>
+  <noscript><p style="padding:24px;color:#fff">Necesitas activar JavaScript para jugar.</p></noscript>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>
